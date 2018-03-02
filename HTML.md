@@ -1,6 +1,6 @@
 # basic
 2018/3/2
-```
+```html
 <meta charset="utf-8">
 <title>菜鸟教程(runoob.com)</title>
 </head>
@@ -22,6 +22,6 @@ xxxxx
 </body>
 </html>
 ```
-```
+```html
 <a href="https://www.youtube.com/results?sp=6gMA&search_query=%E9%99%B3%E9%8D%BE%E8%AA%A0" target="_blank">YouTuber 陳鍾誠</a>
 ```
